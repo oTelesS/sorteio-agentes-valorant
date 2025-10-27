@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Sorteio de Jogadores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="titulo">Sorteio de Jogadores e Agentes</h1>
+        
+        <div class="input-container">
+            <label for="nomes" id="title">Digite os nomes dos jogadores (separados por vírgula):</label>
+            <input type="text" id="name" placeholder="Exemplo: João, Maria, Lucas, Ana, Pedro">
+            <button onclick="addPlayers()" class="btn">Adicionar Nomes</button>
+        </div>
+        
+        <div class="painel">
+            <button onclick="random()" class="btn">Sortear Jogador e Agente</button>
+            <div class="resultado">
+                <p id="resultado">Resultado do Sorteio será exibido aqui...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
